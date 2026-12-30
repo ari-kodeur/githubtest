@@ -1,0 +1,14 @@
+titre,auteurs,domaine,niveau,langue,objectifs
+Apprendre à programmer avec Python 3,Gérard Swinnen,Programmation,débutant,fr,bases;python;algorithmique
+Automate the Boring Stuff with Python,Al Sweigart,Programmation,débutant,en,python;automatisation
+Grokking Algorithms,Aditya Bhargava,Algorithmique,débutant,en,algorithmique;révision
+Learning SQL,Alan Beaulieu,Bases de données,débutant,en,sql;bases de données
+Python for Data Analysis,Wes McKinney,Data,intermédiaire,en,pandas;nettoyage;analyse
+Python Data Science Handbook,Jake VanderPlas,Data,intermédiaire,en,numpy;pandas;visualisation;machine learning
+Practical Statistics for Data Scientists,"Peter Bruce, Andrew Bruce",Statistiques,intermédiaire,en,statistiques;analyse
+Machine Learning avec Scikit-Learn,Aurélien Géron,IA,intermédiaire,fr,machine learning;scikit-learn
+An Introduction to Statistical Learning,"Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",IA,intermédiaire,en,statistiques;machine learning
+Clean Code,Robert C. Martin,Génie logiciel,intermédiaire,en,qualité du code;bonnes pratiques
+The Pragmatic Programmer,"David Thomas, Andrew Hunt",Génie logiciel,intermédiaire,en,bonnes pratiques;carrière
+Introduction to Algorithms,"Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein",Algorithmique,avancé,en,algorithmique;théorie
+Deep Learning,"Ian Goodfellow, Yoshua Bengio, Aaron Courville",IA,avancé,en,deep learning;théorie
